@@ -1,5 +1,6 @@
 # Week 8
 * RESOURCES FROM CLASS:
+   - [Cat](https://drive.google.com/file/d/1usJswZ21bim58dewVrh1WOF3q_fDI99p/view?usp=sharing)
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md) | [Cheatsheet](https://docs.google.com/document/d/1xDKKYGmtY-IrgqN-FEIOnktDSXYflylJ/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
    - [Red to white canvas, point()](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr) | [Random to white canvas, pixels[]](https://editor.p5js.org/icm4.0/sketches/J3YF8v0zA) | [Red to white canvas, createImage()](https://editor.p5js.org/icm4.0/sketches/rd4tTdBdX)
