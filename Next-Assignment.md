@@ -20,3 +20,11 @@
         * Start at 48:00 for "Why isn't the sky blue?" However the entire show is pretty interesting.
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
+
+## Prep for Week 8
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3 (~25 minutes)
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md)
