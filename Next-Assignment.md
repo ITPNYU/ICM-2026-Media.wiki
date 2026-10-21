@@ -18,6 +18,7 @@
 * READ AND WATCH:
    * [Why isn't the sky blue? and other questions about how we see(?) or construct color.](https://radiolab.org/episodes/211119-colors)
         * Start at 48:00 for "Why isn't the sky blue?" However the entire show is pretty interesting.
+        * **OPTIONAL** [What would it mean to see a new color?](https://drive.google.com/file/d/1W8JGLUTbQF3G6XTS5x1tj6Kf0JzEUYbz/view?usp=sharing)
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
 
