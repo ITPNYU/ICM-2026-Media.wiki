@@ -20,7 +20,7 @@
 
 ## About Our Section
 
-Please read the [ICM Code Syllabus](https://github.com/ITPNYU/ICM-2026-Code)
+Please read the [ICM Media Syllabus](https://github.com/ITPNYU/ICM-2026-Media)
 for the course description, learning objectives, and all policies.
 
 In addition, our course section embraces an active-learning approach with the
