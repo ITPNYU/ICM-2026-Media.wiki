@@ -100,7 +100,7 @@ spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1
 ### AI Use
 
 Adding on to the course [AI
-Statement](https://github.com/ITPNYU/ICM-2026-Code/blob/master/README.md#ai-statement),
+Statement](https://github.com/ITPNYU/ICM-2026-Media#ai-statement),
 our section will offer the use of emerging generative AI tools after introducing
 and practicing the basic programming control structures in Weeks 1-7 (ICM Code).
 
