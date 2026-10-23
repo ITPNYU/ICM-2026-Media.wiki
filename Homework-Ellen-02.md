@@ -42,7 +42,7 @@ detail.**
   questions, asking Ellen questions, giving feedback, and helping others when you can
 - and submit homework on time and document your process (see below)
 
-Here’s the [evaluation breakdown](https://github.com/ITPNYU/ICM-2026-Code?tab=readme-ov-file#grading) on our syllabus, but if you are engaged in ways described here, you’ll be on your way!
+Here’s the [evaluation breakdown](https://github.com/ITPNYU/ICM-2026-Media#grading) on our syllabus, but if you are engaged in ways described here, you’ll be on your way!
 
 ### Weekly Assignment Guidelines
 
@@ -54,7 +54,7 @@ the deadline, please reach out to me so that we can consider your options
 together.
 
 Submitted assignments will be marked as complete (full credit), partially
-complete (half credit), or incomplete (no credit) in accordance with the [Assignment Policy](https://github.com/ITPNYU/ICM-2026-Code/blob/master/README.md#assignments).
+complete (half credit), or incomplete (no credit) in accordance with the [Assignment Policy](https://github.com/ITPNYU/ICM-2026-Media/blob/master/README.md#assignments).
 
 **Video Tutorials**
 
