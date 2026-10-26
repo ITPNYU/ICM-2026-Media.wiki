@@ -22,7 +22,7 @@
    - Create a blog post documenting your process. Address / include the following:
       - How did you work together? Did you do everything side-by-side? Did you do independent explorations and then come together? Did one of you start and then the other finish?
       - Sit together with your partner and work through each of the [Color Theory](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color) examples. Identify 2-3 things you notice that might be interesting to explore.
-      - Watch your project 10 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. Compile your observations in a spreadsheet like this.
+      - Watch your project at least 3 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. Compile your observations in a spreadsheet like this.
       - Include references to other projects that inspired or deal with similar ideas as your piece.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
 
