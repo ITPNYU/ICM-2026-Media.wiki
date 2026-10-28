@@ -20,9 +20,11 @@
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
       - Look at Rothko's Cat for [sample code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ).
    - Create a blog post documenting your process. Address / include the following:
-      - How did you work together? What did you do together? What did you do independently? There should be some of both.
+      - How did you work together? What did each of you do independently? What did you do together? There should be some of both.
       - Sit together with your partner and work through each of the [Color Theory](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color) examples. Identify 2-3 things you noticed that might be interesting to explore.
-      - Watch your project at least 3 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. Compile your observations on [this spreadsheet](https://docs.google.com/spreadsheets/d/1oZMcIvB1qqV7DUIlmqD6of2mnIL9RrxnwrNbofLuQ64/edit?usp=sharing).
+      - Iterate on your algorithm at least 3 times. Each time, write down what you changed and how it affected the output. Pick one iteration to post below.
+      - Watch your project at least 3 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. 
+      - Compile your iterations + observations on [this spreadsheet](https://docs.google.com/spreadsheets/d/1oZMcIvB1qqV7DUIlmqD6of2mnIL9RrxnwrNbofLuQ64/edit?usp=sharing).
       - Include references to other projects that inspired or deal with similar ideas as your piece.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
 
