@@ -6,7 +6,8 @@
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD) <-- Using p5 v.1
-   - [Time Delay](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
+   - [Time Delay: Caching video frames](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
+   - [createVideo(): Loading video file](https://editor.p5js.org/icm4.0/sketches/BFgBA8oI4)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    - Rothko's Cat: [v2 code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ) || [v1 code](https://editor.p5js.org/icm4.0/sketches/dGiRlKA72) <-- Use v1 version by duplicating it into your p5 account.
 
