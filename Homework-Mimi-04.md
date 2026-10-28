@@ -9,7 +9,7 @@
    - [Time Delay: Caching video frames](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
    - [createVideo(): Loading video file](https://editor.p5js.org/icm4.0/sketches/BFgBA8oI4)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
-   - Rothko's Cat: [v2 code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ) || [v1 code](https://editor.p5js.org/icm4.0/sketches/dGiRlKA72) <-- Use v1 version by duplicating it into your p5 account.
+   - Rothko's Cat: [p5 v2 code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ) || [p5 v1 code](https://editor.p5js.org/icm4.0/sketches/dGiRlKA72) <-- Use p5 v1 version by duplicating it into your p5 account.
 
 * DO:
    - Work in pairs. Due next week. Manipulate an image or video **at the pixel level*** to create an alternative reality to the one depicted in the original image. No sound. The image should change over the course of the minute. What is revealed? What is obscured? Use the properties of color to focus our attention. 
