@@ -18,7 +18,7 @@
       - Use `createCanvas(windowWidth, windowHeight);`
       - Position and size screen elements in relation to the canvas width and height.
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
-      - Look at Rothko's Cat for [sample code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ).
+      - Look at Rothko's Cat for [v2 code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ) || [v1 code](https://editor.p5js.org/icm4.0/sketches/dGiRlKA72)
    - Create a blog post documenting your process. Address / include the following:
       - How did you work together? What did each of you do independently? What did you do together? There should be some of both.
       - Sit together with your partner and work through each of the [Color Theory](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color) examples. Identify 2-3 things you noticed that might be interesting to explore.
