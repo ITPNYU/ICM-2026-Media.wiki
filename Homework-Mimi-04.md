@@ -3,6 +3,7 @@
 * RESOURCES FROM CLASS:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
    - [push() pop()](https://editor.p5js.org/icm4.0/sketches/Ry2caYVmD)
+   - [2D v 1D Pixelation](https://editor.p5js.org/icm4.0/sketches/c9f-jby_c)
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD) <-- Using p5 v.1
