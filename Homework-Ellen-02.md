@@ -148,4 +148,128 @@ The field of creative technology thrives on community and the open sharing of co
 *Adapted from Dan Shiffman's [Code!](https://docs.google.com/document/d/18UjdDrXUMKgNjIiee9d2WeyV1Z8V1RfBEElkzWKXvbk) course at NYU and Golan Levin's [Interactivity and Computation](http://cmuems.com/2018/60212f/syllabus/academic-integrity/) course at Carnegie Mellon.*
 
 ## Week 8 • Nov 2 • Pixels and Images
-To be updated! 
+
+### In class
+
+- Overview of ICM Media
+- Share HW + AI Lab
+- [Anonymous Check-in Survey](https://forms.gle/A1ZrAWoP5oCcqyLh6)
+- Image files
+- Pixel regions
+- Pixel-level manipulation
+
+### Resources
+
+- Syllabus resources
+  - [Pixels as
+  Data](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
+  - [Computational
+    Color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+- [Image Manipulation with
+  p5](https://awdriggs-teach.github.io/p5art/imageman/images.html) by Adam
+  Driggers, IMA Low Res '25 (uses p5 version 1 for uploading image files)
+- Media resources
+  - [Supported media type and
+  formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+  - Image sources: [Pxhere](https://pxhere.com/) |
+  [Unsplash](https://unsplash.com/) | [Wikimedia
+  Commons](https://commons.wikimedia.org/wiki/Main_Page) and/or your own?
+
+### Examples
+  
+<details>
+
+<summary>p5 examples</summary>
+
+- Rotating shapes/images demo series
+  - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
+  - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
+  - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+  - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
+- [All the ways to create
+images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
+- [Getting started with image files](https://editor.p5js.org/enickles/sketches/HyVqgmgbv)
+- [Animating images](https://editor.p5js.org/enickles/sketches/vwWMY7btr)
+- [Objects with the same image](https://editor.p5js.org/enickles/sketches/l7EHGfJyW)
+- [Pixel and pixel region info](https://editor.p5js.org/enickles/sketches/zMlkr-BtI)
+- [Objects of pixel regions](https://editor.p5js.org/enickles/sketches/ug-kuaXAU)
+- [Review alpha](https://editor.p5js.org/enickles/sketches/c1prGZ1R3)
+- [Canvas pixel array](https://editor.p5js.org/enickles/sketches/q3XM4m0Ho)
+- [Image pixel array - change pixel color](https://editor.p5js.org/enickles/sketches/7HG5T1gsu)
+- [Pixelated image using pixel array - get pixel color to draw a shape](https://editor.p5js.org/enickles/sketches/32OSO6LZ5)
+- [Computational color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+
+</details>
+
+<details>
+
+<summary>Related projects</summary>
+
+- Parts of Whole assignment by
+  [Callie](https://callies-page.notion.site/Parts-of-a-whole-18d949c57beb800085efc5d0a8834145),
+  [Surya](https://surya.website/a-blog/thershold-based-segmenting-icm-w8), and [Omi](https://editor.p5js.org/omi99/sketches/goECzoEGe)
+- [gämma](https://feralfile.com/explore/series/18-gdw?viewMode=Grid#collectionv) by p1xelfool
+- [Kim Asendorf](https://teh.kim/)
+- [#dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch) by Joiri Minaya
+- [Photomontage](https://www.nytimes.com/interactive/2021/10/06/magazine/sohei-nishino-waves-photographs.html)* by Sohei
+Nishino
+- [Four Artworks for The Myth of
+Asian American
+Identity](https://www.nytimes.com/2021/10/05/magazine/asian-american-identity.html)* by Kensuke Koike, Photographs by Tommy Kha
+- [The Constructed Self](https://www.karennavarroph.com/the-constructed-self) by Karen
+Navarro
+- [The Moment We Meet](https://www.youtube.com/watch?v=AvHYZO3yKD4) by Hsin-Chien
+Huang
+- [Joiners](https://www.google.com/search?q=David+Hockney%E2%80%99s+%E2%80%9CJoiners%E2%80%9D&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyz_m4idPsAhVEMt8KHRFxA_kQ_AUoAXoECA4QAw&biw=1304&bih=938) by David
+Hockney
+- [Garbage Selfie](https://www.jennyodell.com/garbage.html) by Jenny Odell
+- First 1/3 of [Coding Challenge: Slitscan Time Displacement
+Effect](https://thecodingtrain.com/challenges/164-slitscan) using the
+[`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images by Coding Train 
+- [Interactive Easter Egg using `copy()`](https://www.instagram.com/nahuel.gerth/p/C0tLOBzsKTu/?img_index=2) by Nahuel Gerth
+- [Pushin' Pusheen Pixels Tutorial](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md) by August
+Luhrs | [Sketch ported to p5 version 2](https://editor.p5js.org/enickles/sketches/p-d6YIUNp)
+- [2D Water Ripple Coding
+Challenge](https://thecodingtrain.com/challenges/102-2d-water-ripple) by Coding Train, [p5
+version](https://editor.p5js.org/enickles/sketches/fQw37M5rs) by Lisa
+Jamhoury
+- *Free NYTimes subscription via
+[NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
+
+</details>
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 8 Worksheet](https://docs.google.com/document/d/1Xn8q8mtLQXOhCczy93iOCKRcy-c0oWY2e8PBeoRyry4/edit?usp=sharing)
+- CREATE • PARTS OF A WHOLE
+  - Create and/or manipulate an image (or images) using pixel regions and/or
+    individual pixels to create an alternative reality than depicted in the
+    source image(s). Work with any kind of imagery you want. Whatever you choose, you might consider these [elements of a
+    photograph](https://github.com/ellennickles/xphoto-s24/blob/main/resources/photograph-elements.md)
+    in your computational approach:
+    - Techniques and attributes: Light, focus, time, motion, vantage point/point
+      of view, framing, cropping, composition
+    - Composition: Shape, line, angle, color and tone, pattern, depth, overall
+      composition
+    - Content: Subject, background, foreground, people, story, mood/feeling,
+      symbol/metaphor, style, genre, artist's intention/purpose, meaning
+  - Submit on [our homework form](). (add link)
+- READ
+  - [Working with video](https://creative-coding.decontextualize.com/video/)
+    tutorial by Allison Parrish
+- WATCH
+  - [Coding Train Video
+    11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+    on capturing your webcam ~10min
+  - Video with machine learning pose estimation
+    - Technical context: [A visual and intuitive understanding of deep learning from Octavio
+    Good](https://www.youtube.com/watch?v=Oqm9vsf_hvU) (0:00 - 9:40) ~10min
+    - Coding Train:
+      - [(Introducing) ml5.js 1.0 (using FaceMesh)](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira)
+        - Part 1: Intro by Dan Shiffman ~20min
+        - Part 2: Guest Conductor Patt Vira ~35min (OPTIONAL, uses vectors)
+      - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
+      - [Hand Pose Detection with ml5.js](https://www.youtube.com/watch?v=vfNHdVbE-l4) ~16min
+  - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
+    on video photo booths, pixel mirrors, painting with pixels, and slit-scan
+    video ~1hr 20min
