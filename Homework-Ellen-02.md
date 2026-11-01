@@ -10,7 +10,7 @@
 
 ## Contents
 - [About Our Section](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#about-our-section)
-- Week 8 • Nov 2 • Pixels and Images
+- [Week 8 • Nov 2 • Pixels and Images](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-8--nov-2--pixels-and-images)
 - Week 9 • Nov 9 • Video and Pose Estimation
 - Week 10 • Nov 16 • Sound Synthesis
 - Week 11 • Nov 23 • Data of Sound, Texts, APIs
