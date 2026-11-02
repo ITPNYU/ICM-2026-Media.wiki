@@ -209,7 +209,7 @@ images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM
   [Callie](https://callies-page.notion.site/Parts-of-a-whole-18d949c57beb800085efc5d0a8834145),
   [Surya](https://surya.website/a-blog/thershold-based-segmenting-icm-w8), and [Omi](https://editor.p5js.org/omi99/sketches/goECzoEGe)
 - [gämma](https://feralfile.com/explore/series/18-gdw?viewMode=Grid#collectionv) by p1xelfool
-- [Kim Asendorf](https://teh.kim/)
+- [Kim Asendorf](https://teh.kim/)'s [alternate.cx/](https://alternate.cx/)
 - [#dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch) by Joiri Minaya
 - [Photomontage](https://www.nytimes.com/interactive/2021/10/06/magazine/sohei-nishino-waves-photographs.html)* by Sohei
 Nishino
