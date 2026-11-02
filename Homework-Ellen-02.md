@@ -5,7 +5,7 @@
 | Contact | [ellen.nickles@nyu.edu](mailto:ellen.nickles@nyu.edu)<br>On weekdays I aim to respond within 24 hours |
 | Student Hours  | Monday 1:00pm – 3:00pm [Sign up here](https://calendar.google.com/calendar/u/0/appointments/AcZssZ2nxjeYXV4KB9fwbbOC8YwHfwNY-TVN4s0voJk=)|
 | Extra Support | ICM Help Sessions Friday 1:00pm - 3:00pm @ Rm 450<br>[Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions) |
-| Our Section  | [Submit assignments here]( update link )<br>[See everyone's responses]( update link )<br>[Our Miro board](https://tinyurl.com/icm26-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2026-Code) |
+| Our Section  | [Submit assignments here Weeks 8-13](https://forms.gle/4MEm1HGinnmjDx8o6)<br>[See everyone's responses Weeks 8-13](https://docs.google.com/spreadsheets/d/1El0Ls1tqt2WChv5cL2oB2tk85SF5ZyrH5BLMvsWqx-U/edit?gid=1788320867#gid=1788320867)<br>[Our Miro board](https://tinyurl.com/icm26-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2026-Code) |
 | General Resources | p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
 
 ## Contents
@@ -253,7 +253,7 @@ Jamhoury
       composition
     - Content: Subject, background, foreground, people, story, mood/feeling,
       symbol/metaphor, style, genre, artist's intention/purpose, meaning
-  - Submit on [our homework form](). (add link)
+  - Submit on [our homework form](https://forms.gle/4MEm1HGinnmjDx8o6). 
 - READ
   - [Working with video](https://creative-coding.decontextualize.com/video/)
     tutorial by Allison Parrish
