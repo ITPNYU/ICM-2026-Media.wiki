@@ -10,7 +10,7 @@
 
 ## Contents
 - [About Our Section](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#about-our-section)
-- [Week 8 • Nov 2 • Pixels and Images](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-8--nov-2--pixels-and-images)
+- [Week 8 • Nov 2 • Images and Pixels](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-8--nov-2--images-and-pixels)
 - Week 9 • Nov 9 • Video and Pose Estimation
 - Week 10 • Nov 16 • Sound Synthesis
 - Week 11 • Nov 23 • Data of Sound, Texts, APIs
@@ -147,7 +147,7 @@ The field of creative technology thrives on community and the open sharing of co
 
 *Adapted from Dan Shiffman's [Code!](https://docs.google.com/document/d/18UjdDrXUMKgNjIiee9d2WeyV1Z8V1RfBEElkzWKXvbk) course at NYU and Golan Levin's [Interactivity and Computation](http://cmuems.com/2018/60212f/syllabus/academic-integrity/) course at Carnegie Mellon.*
 
-## Week 8 • Nov 2 • Pixels and Images
+## Week 8 • Nov 2 • Images and Pixels
 
 ### In class
 
