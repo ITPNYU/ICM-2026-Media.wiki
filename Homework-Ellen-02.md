@@ -196,7 +196,7 @@ images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM
 - [Review alpha](https://editor.p5js.org/enickles/sketches/c1prGZ1R3)
 - [Canvas pixel array](https://editor.p5js.org/enickles/sketches/q3XM4m0Ho)
 - [Image pixel array - change pixel color](https://editor.p5js.org/enickles/sketches/7HG5T1gsu)
-- [Pixelated image using pixel array - get pixel color to draw a shape](https://editor.p5js.org/enickles/sketches/32OSO6LZ5)
+- [Pixelated image using pixel array - extract pixel color to draw a shape](https://editor.p5js.org/enickles/sketches/32OSO6LZ5)
 - [Computational color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
 </details>
