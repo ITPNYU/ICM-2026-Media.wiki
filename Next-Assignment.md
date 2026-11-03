@@ -1,3 +1,5 @@
+[The Brain Injury that made Edward Freytag a Musical Genius](https://www.nytimes.com/interactive/2026/11/02/magazine/brain-injury-music-perfect-pitch-edward-freytag.html?unlocked_article_code=1.NlE.4fCD.5BHirmO13W1a&smid=url-share) | [Amadeus Dictation Scene with Animated Score](https://www.youtube.com/watch?v=dJ0AkP_BFhs)
+
 # Week 9
 
 * RESOURCES FROM CLASS:
