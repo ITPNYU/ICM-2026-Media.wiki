@@ -1,5 +1,3 @@
-[The Brain Injury that made Edward Freytag a Musical Genius](https://www.nytimes.com/interactive/2026/11/02/magazine/brain-injury-music-perfect-pitch-edward-freytag.html?unlocked_article_code=1.NlE.4fCD.5BHirmO13W1a&smid=url-share) | [Amadeus Dictation Scene with Animated Score](https://www.youtube.com/watch?v=dJ0AkP_BFhs)
-
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
@@ -12,10 +10,6 @@
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1yLzUu_I-tzX5eG1ww9Xbf-lv_nhPx8yN/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
    - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1ZHbl285I_O6GarTE64-YD_8sU9qDac08?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create a 60s piece of music where music is any organization of sound with the capacity for narrative. No visuals. Just sound.
-      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
-      - Prepare 2-5 words to describe the sound as it progresses over the 60s. What is the narrative? (Can be abstract.)
-      - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
@@ -28,8 +22,9 @@
    * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
    * Short videos and articles:
       * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
-      * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
-      * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+      * [The Brain Injury that made Edward Freytag a Musical Genius](https://www.nytimes.com/interactive/2026/11/02/magazine/brain-injury-music-perfect-pitch-edward-freytag.html?unlocked_article_code=1.NlE.4fCD.5BHirmO13W1a&smid=url-share) | [Amadeus Dictation Scene with Animated Score](https://www.youtube.com/watch?v=dJ0AkP_BFhs)
+   * If you're unfamiliar with solfege: [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * If you're unfamiliar with noise(): [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
 
 ***
 
