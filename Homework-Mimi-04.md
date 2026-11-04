@@ -39,6 +39,8 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch: Code](Link to Code), [Title of Sketch: Fullscreen](Link to Fullscreen)
+   * Yuyuan& Hanna -- Group Blog(https://app.notion.com/p/Week9-Pixel-40733caa0afd806683c8f9ffd77695fe?source=copy_link), [Flower](https://editor.p5js.org/zw3122/sketches/11N7l7FQN), [Flower](https://editor.p5js.org/zw3122/full/11N7l7FQN)
+
 
 ***
 
