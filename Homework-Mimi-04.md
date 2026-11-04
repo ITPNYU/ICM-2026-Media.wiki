@@ -9,7 +9,7 @@
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/168hBA1PIPEIYq6IPeJLuCBufTp496Xl5/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
-   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1ZHbl285I_O6GarTE64-YD_8sU9qDac08?usp=sharing).
+   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/10z0Ijed8gEbJKyTQlxYLmw6ci6-t2l9o?usp=sharing).
 
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s) (00:26 to 01:14 ~48min)
