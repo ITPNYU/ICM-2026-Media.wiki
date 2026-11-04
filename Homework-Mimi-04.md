@@ -66,5 +66,3 @@
         * **OPTIONAL** [What would it mean to see a new color?](https://drive.google.com/file/d/1W8JGLUTbQF3G6XTS5x1tj6Kf0JzEUYbz/view?usp=sharing)
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
-
-*[Doha&Elie Blog](https://app.notion.com/p/W9_ICM_The-Illusion-of-Choice-in-Consumer-Culture-40e2ecda6110806986d8ce1a35bef35d?source=copy_link)[The Illusion of Choice in Consumer Culture](https://editor.p5js.org/es7211/full/EOwYc7qWW) [Code](https://editor.p5js.org/es7211/sketches/EOwYc7qWW)
