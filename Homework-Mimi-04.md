@@ -2,7 +2,7 @@
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
-   - [loadSound() - Single](https://editor.p5js.org/icm4.0/sketches/ihHM4sthU)(https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
+   - [loadSound()](https://editor.p5js.org/icm4.0/sketches/ihHM4sthU)(https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
    - [Mic p5.FFT() p5v1.0](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG) | [Mic Amp p5v2.0](https://editor.p5js.org/icm4.0/sketches/6XCqY2UbS)
    - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
    - [Oscillator Melodies: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
