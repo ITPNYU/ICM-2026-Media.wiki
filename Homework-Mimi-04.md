@@ -8,7 +8,7 @@
    - [Oscillator Melodies: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
 
 * DO:
-   - [Complete this worksheet](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing).
+   - [Complete this worksheet](https://docs.google.com/document/d/168hBA1PIPEIYq6IPeJLuCBufTp496Xl5/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
    - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1ZHbl285I_O6GarTE64-YD_8sU9qDac08?usp=sharing).
 
 * READ AND WATCH:
