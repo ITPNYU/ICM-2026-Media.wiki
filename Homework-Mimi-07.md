@@ -39,7 +39,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch: Code](Link to Code), [Title of Sketch: Fullscreen](Link to Fullscreen)
-
+   * Isabelle --[week8 Blog](https://app.notion.com/p/week-8-40d088469947806481a8c1e4f9230bb6?source=copy_link)[red house1-2](https://editor.p5js.org/lw3981/sketches/k0liXcsph)
 ***
 
 # Week 8
