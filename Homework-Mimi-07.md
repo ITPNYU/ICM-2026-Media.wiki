@@ -44,6 +44,8 @@
    * Jiani & Sumru -- [Week9](https://docs.google.com/document/d/1nKe3gAHWzflb2ln95yBNf5EsmlOYOR7IGDwPhnl3OVs/edit?usp=sharing), [Title of Sketch: Code](Link to Code), [Title of Sketch: Fullscreen](https://editor.p5js.org/jw10271/full/2Zg0yJ4H2)
    * Bruce & Wenjing -- [Week 9 Blog](https://app.notion.com/p/Week-9-Blog-40ded30db34680948473f628d6e1bcee?source=copy_link), [EYES](https://editor.p5js.org/Bruce04117/sketches/6tawLy4EZ), [EYES Fullscreen](https://editor.p5js.org/Bruce04117/full/6tawLy4EZ)
    * Sam & Zerui -- [Code](https://editor.p5js.org/samuelgoldman/sketches/WQEKEekvk), [Full Screen](https://editor.p5js.org/samuelgoldman/full/WQEKEekvk), [Blog](https://wp.nyu.edu/samuelgoldman/week-9-intro-to-comp-media/)
+   
+   *Leyto & Khalil --[week9 blog](https://app.notion.com/p/[week9](https://app.notion.com/p/week9-40ff18411fac814e86a9e101b0d19689?source=copy_link)-40ff18411fac814e86a9e101b0d19689?source=copy_link); [cat](https://editor.p5js.org/Leyto0325/sketches/3UFso-sC2)
 
 ***
 
