@@ -43,6 +43,7 @@
    * Zoe & Qinjie-- [Week8 Blog](https://held-kilometer-678.notion.site/Week8-Group-work-4085d596618580898c7bfe1cf490acc1), [Sketch 1](https://editor.p5js.org/zy13140119008/sketches/to0zE8j9E), [Sketch1 Fullscreen](https://editor.p5js.org/zy13140119008/full/to0zE8j9E),[Sketch 2](https://editor.p5js.org/zy13140119008/sketches/35ILHj-GH), [Sketch2 Fullscreen](https://editor.p5js.org/zy13140119008/full/35ILHj-GH),[Sketch 3](https://editor.p5js.org/zy13140119008/sketches/Bce7uE-_r), [Sketch3 Fullscreen](https://editor.p5js.org/zy13140119008/full/Bce7uE-_r)
 Leyto & Khalil --[week9 blog](https://app.notion.com/p/[week9](https://app.notion.com/p/week9-40ff18411fac814e86a9e101b0d19689?source=copy_link)-40ff18411fac814e86a9e101b0d19689?source=copy_link)[cat](https://editor.p5js.org/Leyto0325/sketches/3UFso-sC2)
    * Jiani & Sumru -- [Week9](https://docs.google.com/document/d/1nKe3gAHWzflb2ln95yBNf5EsmlOYOR7IGDwPhnl3OVs/edit?usp=sharing), [Title of Sketch: Code](Link to Code), [Title of Sketch: Fullscreen](Link to Fullscreen)
+   * Bruce & Wenjing -- [Week 9 Blog](https://app.notion.com/p/Week-9-Blog-40ded30db34680948473f628d6e1bcee?source=copy_link), [EYES](https://editor.p5js.org/Bruce04117/sketches/6tawLy4EZ), [EYES Fullscreen](https://editor.p5js.org/Bruce04117/full/6tawLy4EZ)
 
 ***
 
