@@ -72,6 +72,7 @@
    * Yuyuan& Hanna -- [Group Blog](https://app.notion.com/p/Week9-Pixel-40733caa0afd806683c8f9ffd77695fe?source=copy_link), [Flower](https://editor.p5js.org/zw3122/sketches/11N7l7FQN), [Flower](https://editor.p5js.org/zw3122/full/11N7l7FQN)
    * Kate & Yulan - [Kate's blog](https://app.notion.com/p/kateju/Color-assignment-40a3d290f794801495d5e2b4d35075c8?source=copy_link), [Neon Cat](https://editor.p5js.org/kakateju/sketches/E-7AgchFB), [Fullscreen](https://editor.p5js.org/kakateju/full/E-7AgchFB)
   * Doha& Elie - [Blog](https://app.notion.com/p/W9_ICM_The-Illusion-of-Choice-in-Consumer-Culture-40e2ecda6110806986d8ce1a35bef35d?source=copy_link),[The Illusion of Choice in Consumer Culture](https://editor.p5js.org/es7211/full/EOwYc7qWW), [Code](https://editor.p5js.org/es7211/sketches/EOwYc7qWW)
+  * Donavan & Shuyu -- [Shuyu's Blog](https://app.notion.com/p/Week8-Blog-pixel-Group-40ac2fddfb2b8094afe1c4b5db45fd24?source=copy_link) , [Code](https://editor.p5js.org/dl6230/full/tIu2mQD9d), [Code in Screen](https://editor.p5js.org/dl6230/full/tIu2mQD9d). 
 
 
 ***
