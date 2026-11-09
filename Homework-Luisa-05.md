@@ -3,6 +3,26 @@
 - You can see your peers' work on [this spreadsheet](https://docs.google.com/spreadsheets/d/1um_KkSvezwi04d3NRpEXIp4NK2B9Ki5jdLMJk1xiP80/edit?resourcekey#gid=196398129) 
 - [Sign up for office hours here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ta2a4u-gElsSrutc42qq-OKV9FO41M19nl6rRjit-0b9huzFI_nlm-4mCxmeqxXQsAzpEFbOX?gv=true)
 
+## Week 10
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1-Lzh8Th62ViAg1vdGhpaFuuc6BE3Zkdd/edit).
+   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/10z0Ijed8gEbJKyTQlxYLmw6ci6-t2l9o?usp=sharing).
+
+* READ AND WATCH:
+   * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s) (00:26 to 01:14 ~48min)
+      * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
+      * [Pitch, rhythm and timbre.](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1940s)
+      * [Is rhythm different across cultures?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2335s)
+      * [Comparing musical predictions across cultures](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2700s)
+      * [Bobby McFerrin demonstrates the power of the pentatonic](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3534s)
+      * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
+   * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
+   * Short videos and articles:
+      * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+      * [The Brain Injury that made Edward Freytag a Musical Genius](https://www.nytimes.com/interactive/2026/11/02/magazine/brain-injury-music-perfect-pitch-edward-freytag.html?unlocked_article_code=1.NlE.4fCD.5BHirmO13W1a&smid=url-share) | [Amadeus Dictation Scene with Animated Score](https://www.youtube.com/watch?v=dJ0AkP_BFhs)
+   * If you're unfamiliar with solfege: [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * If you're unfamiliar with noise(): [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
 # Week 9
 
 * DO:
