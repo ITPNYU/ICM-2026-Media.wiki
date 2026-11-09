@@ -273,3 +273,237 @@ Jamhoury
   - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
     on video photo booths, pixel mirrors, painting with pixels, and slit-scan
     video ~1hr 20min
+
+## Week 9 • Nov 9 • Video and Pose Estimation
+
+### In class
+
+- Share HW + AI Lab
+- Video
+- Webcam
+- Pose estimation with ml5.js
+  - BodyPose
+  - HandPose
+  - FaceMesh
+- Related projects
+
+### Resources
+
+<details>
+
+<summary>Syllabus</summary>
+
+- [Pixels as
+  data](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
+- [Manipulating pixel
+  data](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
+
+</details>
+
+<details>
+
+<summary>Media Files</summary>
+
+- [Supported media type and
+    formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+- [Moving Image Archive](https://www.movingimagearchive.com/) | [Videvo](https://www.videvo.net) | [Videezy](https://www.videezy.com/) or
+    your own
+- Downsize video files: [VLC](https://www.videolan.org/vlc/index.html) (free) >
+  File > Convert / Stream > Customize > Video codec
+- [p5.MediaElement methods](https://p5js.org/reference/p5/p5.MediaElement/)
+    (.play(), .stop(), .onended(), and more!)
+
+</details>
+
+<details>
+
+<summary>ml5 Pose Estimation</summary>
+
+- BodyPose [Reference](https://docs.ml5js.org/#/reference/BodyPose)
+  - [MoveNet Keypoint
+    Diagram](https://github.com/tensorflow/tfjs-models/tree/master/pose-detection#keypoint-diagram)
+  - [BlazePose Keypoint
+    Diagram](https://github.com/tensorflow/tfjs-models/tree/master/pose-detection#blazepose-keypoints-used-in-mediapipe-blazepose)
+  - [MoveNet.SinglePose Model
+    Card](https://storage.googleapis.com/movenet/MoveNet.SinglePose%20Model%20Card.pdf)
+  - [MediaPipe BlazePose CHUM 3D Model
+    Card](https://drive.google.com/file/d/10WlcTvrQnR_R2TdTmKw0nkyRLqrwNkWU/)
+- HandPose [Reference](https://docs.ml5js.org/#/reference/HandPose)
+  - [Keypoint
+    Diagram](https://github.com/tensorflow/tfjs-models/tree/master/hand-pose-detection#keypoint-diagram)
+  - [Hand Detection/Tracking Model
+    Card](https://drive.google.com/file/d/1sv4sSb9BSNVZhLzxXJ0jBv9DqD-4jnAz/)
+- FaceMesh [Reference](https://docs.ml5js.org/#/reference/FaceMesh)
+  - [Landmarks
+    Diagram](https://github.com/tensorflow/tfjs-models/blob/master/face-landmarks-detection/mesh_map.jpg)
+  - [MediaPipe FaceMesh Model
+    Card](https://drive.google.com/file/d/1VFC_wIpw4O7xBOiTgUldl79d9LA-LsnA/)
+
+</details>
+
+### Examples
+
+Thanks to [IMA Intro to ML for the Arts](https://github.com/ml5js/Intro-ML-Arts-IMA-F24) for many of these
+  examples and related project resources!
+
+<details>
+
+<summary>p5 examples</summary>
+
+- Video
+  - [Video file basics](https://editor.p5js.org/enickles/sketches/gKveQVbrZ)
+  - [Video pixel regions with `get()` and `copy()`](https://editor.p5js.org/enickles/sketches/va5ljjMst)
+  - [Pixelated video](https://editor.p5js.org/enickles/sketches/q3cfGEbsc)
+- Webcam
+  - [Webcam basics](https://editor.p5js.org/enickles/sketches/IhLJ_hyPX)
+  - [Webcam rotate](https://editor.p5js.org/enickles/sketches/VHa5vPDij)
+  - [Webcam rainbow grid](https://editor.p5js.org/enickles/sketches/Bmbu_PyxD)
+  - [Webcam pixel array](https://editor.p5js.org/enickles/sketches/DqL_Yk562)
+- ml5 Pose Estimation
+  - BodyPose
+    - [Getting started with BodyPose](https://editor.p5js.org/enickles/sketches/7NfMrjuEq)
+    - MoveNet [Keypoints](https://editor.p5js.org/ml5/sketches/c8sl_hGmN)
+    - BlazePose [Keypoints](https://editor.p5js.org/ml5/sketches/OukJYAJAb)
+    - [Coding Train
+      examples*](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) p5 v1
+  - HandPose
+    - [Getting started with HandPose](https://editor.p5js.org/enickles/sketches/RoKOUiig4)
+    - [Parts](https://editor.p5js.org/ml5/sketches/DNbSiIYKB)
+    - [Keypoints](https://editor.p5js.org/ml5/sketches/QGH3dwJ1A)
+    - [Particles*](https://editor.p5js.org/jackbdu/sketches/4Pd5XgWtC) by Jack
+      B. Du p5 v1
+    - [Quadrilateral*](https://editor.p5js.org/jackbdu/sketches/s3uqE-9fA) by
+      Jack B. Du p5 v1
+    - [Quadrilateral with
+      texture*](https://editor.p5js.org/jackbdu/sketches/JwMBQyES3) by Jack B.
+      Du p5 v1
+    - [Pinch to paint*](https://editor.p5js.org/ima_ml/sketches/v1x7MSdLW) p5 v1
+    - [Start-stop detecting](https://editor.p5js.org/ml5/sketches/W9vFFT5RM)
+      (also works for BodyPose and FaceMesh)
+    - [Coding Train
+      examples*](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/hand-pose)
+      scroll down
+  - FaceMesh
+    - [Face keypoints](https://editor.p5js.org/ml5/sketches/lCurUW1TT)
+    - [Face bounding box](https://editor.p5js.org/ml5/sketches/fMCIspRD7_)
+    - [Parts keypoints](https://editor.p5js.org/ml5/sketches/EjynWxazD4)
+    - [Parts bounding box](https://editor.p5js.org/ml5/sketches/F9jRILxn2)
+    - [Shapes from parts](https://editor.p5js.org/ml5/sketches/6qj0M3ElM)
+    - [Lip contours*](https://editor.p5js.org/ima_ml/sketches/8xB4wpH16) p5 v1
+    - [Image texture*](https://editor.p5js.org/ima_ml/sketches/wVbQau7li) p5 v1
+    - [Triangulation*](https://editor.p5js.org/jackbdu/sketches/J_NYWKtT7) by
+      Jack B. Du p5 v1
+    - [Face masks*](https://editor.p5js.org/jackbdu/sketches/O6BB8iRHv) by Jack
+      B. Du p5 v1
+  - [Dora Do's](https://doradocodes.com/) [ml5 workshop](https://doradocodes.notion.site/ml5) for IMA Low Res!
+
+</details>
+
+<details>
+
+<summary>Related projects</summary>
+
+- Video and pixels (no AI)
+  - [Video photo booths, pixel mirrors, painting with pixels, and slit-scan
+    video](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+    from The Coding Train
+  - [Flickering Existence](https://liuchang.work/Flickering-Existence) by
+    Liu Chang
+  - [p5VideoKit - dashboard for mixing video in
+    browser](https://github.com/jht1493/p5VideoKit) by John Henry Thompson
+  - [Online Live Performance](https://www.ygzhang.com/online-live-performance.html) by Yuguang
+    Zhang and Nuntinee Tansrisakul
+- Misc
+  - [PoseNet
+    Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/) by Maya
+    Man (PoseNet preceded BodyPose)
+  - [Drawing with Body](http://cmuems.com/2018/60212f/casher/10/12/casher-body/)
+    by Casher
+  - [Bubbles](https://www.instagram.com/p/C6S5BHPCGu3/) by Nahuel Gerth
+  - [ml5.js Community Projects](https://ml5js.org/community/)
+- Mirrors / Masks
+  - [Interactive Art](http://www.smoothware.com/danny/) by Danny Rozin
+  - [Más Que la
+    Cara](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) by Zach
+    Lieberman
+  - [Aspire
+    Mirror](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
+    | [The Algorithmic Justice League](https://www.ajl.org/) by Joy
+    Buolamwini
+  - [Move Mirror](https://experiments.withgoogle.com/move-mirror) by Google
+    Creative Lab
+- Movement / Performance
+  - [Doppelgänger](https://nuum.co/project/doppelganger) by NUUM Collective
+  - [MAXforum: Art Of Movement
+    Mapping](https://www.youtube.com/watch?v=hqDnna6dqFY) (talk)
+    Artist/Programmer Lisa Jamhoury, Artist/Technologist Mimi Yin, and
+    Neurobiologist Dr. Ryan York discuss the creative constraints and
+    possibilities of working with AI and movement mapping on humans (and other
+    organisms!)
+  - [Body, Movement, Language: AI Sketches With Bill T.
+    Jones](https://experiments.withgoogle.com/billtjonesai) by Google Creative
+    Lab
+  - [Ballet Rotoscope](https://www.youtube.com/watch?v=yzJk6ww3LD0) by Euphrates
+  - [Messa di Voce](https://vimeo.com/2892576) by Golan Levin, Zach Lieberman,
+    Jaap Blonk, and Joan La Barbara
+- Animation
+  - [The Treachery of Sanctuary](https://www.youtube.com/watch?v=I5__9hq-yas) by Chris Milk
+  - [Pose
+    Animator](https://blog.tensorflow.org/2020/05/pose-animator-open-source-tool-to-bring-svg-characters-to-life.html)
+    by Shan Huang
+  - [Puppet Parade - Interactive Kinect Puppets](https://vimeo.com/34824490) by
+    Design I/O
+- Text / Type
+  - [Text Rain](http://camilleutterback.com/projects/text-rain/) by Romy
+    Achituv & Camille Utterback
+  - [Touch Type: Interactive
+    Typography](https://experiments.withgoogle.com/touch-type) by Richard Yee
+  - [Finger Talk](https://www.media.mit.edu/projects/finger-talk/overview/) by
+    Future Sketches
+  - [Magnet Poetry](https://www.instagram.com/p/C8xXy0NR_IJ/?img_index=1) by
+    Lea Naisberg
+  - [Embodied Typography](https://www.instagram.com/p/CrLLNzGLcoA/?img_index=1)
+    by Nahuel Gerth
+  - [Finger Numerals](https://www.instagram.com/p/CsBMOvUL4CP/) by Nahuel Gerth
+  - [Fingerspelling](https://www.hellomonday.com/work/fingerspelling) by Hello
+    Monday
+- Games
+  - [Qua*run*tine](https://charliegerard.dev/project/quaruntine) and [Beat
+    pose](https://charliegerard.dev/project/beat-pose/) by Charlie Gerard
+  - [ITP Web Olympic](https://vibertthio.com/web-olympic/) by Vibert Thio  
+- Body assignment (see below) by
+  [Jesse](https://jessiezhai-itp.cargo.site/icm-week9),
+  [Dean](https://troubled-feverfew-aa9.notion.site/yoga5-js-13657a4143dd801d93f7e4645d2a97b2),
+  and [Surya](https://surya.website/a-blog/bodies-as-instruments-icm-w9)
+- NYTimes Opinion [The Racist History Behind Facial Recognition: When will we finally learn we cannot predict people’s character from their appearance?](https://www.nytimes.com/2019/07/10/opinion/facial-recognition-race.html?unlocked_article_code=1.xU8.zUe_.lBl039YC2LuW&smid=url-share)
+
+</details>
+
+### Assignment due the night before our next class
+
+- No worksheet this week!
+- CREATE • BODY
+  - The idea this week is to center an experience around the body: yours,
+    someone else's, or a particular audience.
+  - Choose the tools and techniques
+    that make the most sense for the concept, keeping in mind that pose
+    estimation extends choices for interactive design beyond the mouse and
+    keyboard, which prioritize the hands and fingers for communication and
+    expression in a very specific way.
+    - Some questions to start brainstorming:
+      - What are the private, public, and performative aspects of bodies?
+      - How are bodies imagined, idealized, reflected, altered?
+      - What is the personal and cultural significance of masks for ritual, to
+      explore identity, hide, entertain, frighten, etc.
+      - In what ways can you use the body for expressive input? Consider choices
+      for the part(s), position, distance between parts, direction of movement, and
+      [speed](https://editor.p5js.org/enickles/sketches/XEZs-YF-X).
+  - Submit on [our homework form](https://forms.gle/4MEm1HGinnmjDx8o6).
+- WATCH • [Coding Train Videos 17.1 - 17.3, 17.5 -
+  17.8](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+  on sound
+  ([code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound))
+  ~90min
+  - These examples use p5 version 1 and loadSound() now works differently in p5
+    v2 using async/await instead of preload(). See
+    [documentation](https://p5js.org/reference/p5/loadSound/).
