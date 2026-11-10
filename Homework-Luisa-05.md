@@ -6,7 +6,7 @@
 ## Week 10
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1-Lzh8Th62ViAg1vdGhpaFuuc6BE3Zkdd/edit).
-   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/10z0Ijed8gEbJKyTQlxYLmw6ci6-t2l9o?usp=sharing).
+   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1xEl1CVcsnMsWp4DhK6U0gakuLSLYnx_a).
 
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s) (00:26 to 01:14 ~48min)
