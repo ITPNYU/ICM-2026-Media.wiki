@@ -67,7 +67,7 @@
       * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
    * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
    * Short videos and articles:
-      * [Why repeating words sound like music to your brain](https://en.wikipedia.org/wiki/Speech-to-song_illusion) - Focus on the last example: "But they sometimes behave so strangely."
+      * [Why repeating words sound like music to your brain](https://en.wikipedia.org/wiki/Speech-to-song_illusion) | [Listen to sound recording.](https://drive.google.com/file/d/1XXrvO38nHJ6qS3ZyDd-pt0eNIw9Rjapk/view?usp=sharing) 
       * [The Brain Injury that made Edward Freytag a Musical Genius](https://www.nytimes.com/interactive/2026/11/02/magazine/brain-injury-music-perfect-pitch-edward-freytag.html?unlocked_article_code=1.NlE.4fCD.5BHirmO13W1a&smid=url-share) | [Amadeus Dictation Scene with Animated Score](https://www.youtube.com/watch?v=dJ0AkP_BFhs)
    * If you're unfamiliar with solfege: [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
    * If you're unfamiliar with noise(): [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
