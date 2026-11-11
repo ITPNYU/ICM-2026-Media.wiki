@@ -1,3 +1,49 @@
+## Week 11
+* RESOURCES FROM CLASS:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/04_sound.md)
+   - Code Examples:
+      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+         - [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)      
+      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+      - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+      - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+      - [Shifting pitch using playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+      - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
+   - Listening Examples
+      - [Doe-a-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+      - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
+      - [It's a hard rain a gonna fallin'](https://www.youtube.com/watch?v=T5al0HmR4to)
+      - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
+      - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
+      - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
+
+* DO:
+   - Work in pairs. Due next week. Build a 60s algorithmic sound composition. No visuals. Just sound. 
+      - You can use samples, looping and interaction, but be sure to incorporate an algorithmic component to your composition. 
+      - If you use `noise()` or `random()`, use `noiseSeed(0)` and `randomSeed(0)` so you generate the same series of numbers each time you run the sketch.
+      - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
+   - Ideas for what you could do. Go deep on 1 or layer them.
+      - Design an algorithm to generate a melody. Use an existing scale or build the melody using your own scale with custom pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music)) Amplify it with harmonies.
+      - Design an algorithm to generate a rhythm.
+      - Synthesize sound to play with **timbre** like in [this project](https://editor.p5js.org/nasif-co/sketches/QRYdhD3cB) from 2024. Design a set of frequencies with the oscillator and/or make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and [manipulate their playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w) to control pitch instead of the oscillator.
+      - **DON'T DJ** If you use sound files, manipulate them computationally. Design an algorithm to play from different cue points.  
+   - Process:
+      - Sit together with your partner and listen to the examples from class. Identify 2-3 things you noticed that might be interesting to explore.
+      - Iterate on your algorithm at least 3 times. Each time, write down what you changed and how it affected the output. Pick one iteration to post below.
+      - Watch your project at least 3 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. 
+      - Compile your iterations + observations on [this spreadsheet](https://docs.google.com/spreadsheets/d/10_y0erxrPEtHaDQzvfb13an0uBrbgAKDB1R9MaxKjaw/edit?usp=sharing).
+      - Document how you worked together in a blog post. Describe what you did individually and what you did together. 
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post)
+
+***
+
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
