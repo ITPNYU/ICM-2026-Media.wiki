@@ -33,7 +33,7 @@
       - Sit together with your partner and listen to the examples from class. Identify 2-3 things you noticed that might be interesting to explore.
       - Iterate on your algorithm at least 3 times. Each time, write down what you changed and how it affected the output. Pick one iteration to post below.
       - Watch your project at least 3 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. 
-      - Compile your iterations + observations on [this spreadsheet](https://docs.google.com/spreadsheets/d/10_y0erxrPEtHaDQzvfb13an0uBrbgAKDB1R9MaxKjaw/edit?usp=sharing).
+      - Compile your iterations + observations on [this spreadsheet](https://docs.google.com/spreadsheets/d/10hEl0SFbrlbqnpTawE5552hAGiQIGOKbly1u2qirxjM/edit?usp=sharing).
       - Document how you worked together in a blog post. Describe what you did individually and what you did together. 
 
 * READ AND WATCH:
