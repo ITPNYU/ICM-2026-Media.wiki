@@ -37,7 +37,7 @@
       - Document how you worked together in a blog post. Describe what you did individually and what you did together. 
 
 * READ AND WATCH:
-   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)(~40mins)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post)
