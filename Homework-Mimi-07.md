@@ -40,7 +40,7 @@
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)(~40mins)
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post)
+   * Jiani & Isabelle -- [week 11 Blog](https://docs.google.com/document/d/1YBeazlSE-aDzSdHNJSLxO6dms5PBJ7t5fM4FoP2t78E/edit?usp=sharing)
 
 ***
 
