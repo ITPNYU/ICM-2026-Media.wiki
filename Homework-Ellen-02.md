@@ -12,7 +12,7 @@
 - [About Our Section](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#about-our-section)
 - [Week 8 • Nov 2 • Images and Pixels](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-8--nov-2--images-and-pixels)
 - [Week 9 • Nov 9 • Video and Pose Estimation](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-9--nov-9--video-and-pose-estimation)
-- Week 10 • Nov 16 • Sound Synthesis
+- [Week 10 • Nov 16 • Sound Synthesis](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-10--nov-16--sound-synthesis)
 - Week 11 • Nov 23 • Data of Sound, Texts, APIs
 - Week 12 • Nov 30 • Final Project Proposals
 - Week 13 • Dec 7 • Final Project User Testing
