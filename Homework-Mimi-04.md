@@ -7,7 +7,6 @@
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
    - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
-   - [Are pop lyrics getting more repetitive?](https://pudding.cool/2017/05/song-repetition/)
 
 * READ AND WATCH:
    - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
