@@ -42,7 +42,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post)
    * Doha&Hanna -- [Blog_w11](https://app.notion.com/p/W11_ICM_Infinity-and-Beyond-Algorithmic-Music-Project-41c2ecda611080798dd8c03a04448ade?source=copy_link), [Infinity and Beyond](https://editor.p5js.org/doha5021dh/full/2hyHcFUHQ)
-
+   * Shelby & Kate -- [Blog for November 18, 2026] (https://docs.google.com/document/d/14DLPZn0pzPOTxUxpw9wN_nUDqkfMXgN9kLJRr-C-SbY/edit?tab=t.hfe93fwcei6k)
 ***
 
 ## Week 10
