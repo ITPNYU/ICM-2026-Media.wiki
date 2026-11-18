@@ -3,7 +3,7 @@
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-   - [Regular Expression Builder](https://regexr.com/)
+   - [Regular Expression Builder](https://regex101.com/substitution)
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
    - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
