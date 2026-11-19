@@ -71,6 +71,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post)
    * Doha&Hanna -- [Blog_w11](https://app.notion.com/p/W11_ICM_Infinity-and-Beyond-Algorithmic-Music-Project-41c2ecda611080798dd8c03a04448ade?source=copy_link), [Infinity and Beyond](https://editor.p5js.org/doha5021dh/full/2hyHcFUHQ)
    * Shelby & Kate -- [Blog for November 18, 2026](https://docs.google.com/document/d/14DLPZn0pzPOTxUxpw9wN_nUDqkfMXgN9kLJRr-C-SbY/edit?tab=t.hfe93fwcei6k)
+   * Shuyu & Amy -- [ICM Sound Blog](https://docs.google.com/document/d/1CpGoZTIMGCLXc9AwxwyOlA3Idj4TYNsz_WGMv0B9I-E/edit?tab=t.0)
 ***
 
 ## Week 10
@@ -148,6 +149,7 @@
    * Kate & Yulan - [Kate's blog](https://app.notion.com/p/kateju/Color-assignment-40a3d290f794801495d5e2b4d35075c8?source=copy_link), [Neon Cat](https://editor.p5js.org/kakateju/sketches/E-7AgchFB), [Fullscreen](https://editor.p5js.org/kakateju/full/E-7AgchFB)
   * Doha& Elie - [Blog](https://app.notion.com/p/W9_ICM_The-Illusion-of-Choice-in-Consumer-Culture-40e2ecda6110806986d8ce1a35bef35d?source=copy_link),[The Illusion of Choice in Consumer Culture](https://editor.p5js.org/es7211/full/EOwYc7qWW), [Code](https://editor.p5js.org/es7211/sketches/EOwYc7qWW)
   * Donavan & Shuyu -- [Shuyu's Blog](https://app.notion.com/p/Week8-Blog-pixel-Group-40ac2fddfb2b8094afe1c4b5db45fd24?source=copy_link) , [Code](https://editor.p5js.org/dl6230/full/tIu2mQD9d), [Code in Screen](https://editor.p5js.org/dl6230/full/tIu2mQD9d). 
+  * Amy & Shelby & Steven -- [ICM Pixels Blog](https://docs.google.com/document/d/1gmsi-C99cwXLYaU2Dzv2G1a-1GFsa7MpEhrLD7UGloo/edit?usp=sharing), [Code](https://editor.p5js.org/Yire/sketches/z0IpNpl9vA), [Fullscreen](https://editor.p5js.org/Yire/full/z0IpNpl9vA)
 
 
 ***
