@@ -10,7 +10,7 @@
 
 * READ AND WATCH:
    - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
-   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/17RpWFVh_Unod6Z5YHQ0JK-MANsppTtIk1RIxZikAJyo/edit?usp=sharing)
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/1WF1rGVh9t6jCggUFQTteHmirTyC9Mp_6ZT8v11VmlbI/edit?usp=sharing)
       * What does it mean to understand something?
          * Highlight 1 thing you understand.
          * And 1 thing you don't understand. 
