@@ -26,7 +26,7 @@
    * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/06_data.md#data-apis-and-json)
 
 * DO:
-   - [Complete this Worksheet](https://docs.google.com/document/d/1UvaozoI_eB4DhqxvYXUI5-URlZyAlq8c/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   - [Complete this Worksheet](https://docs.google.com/document/d/1hv-PT_k1AlJ-hzx6VP6OT_I8mpUCdUU1/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
 ***
