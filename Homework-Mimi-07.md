@@ -42,6 +42,7 @@
 #### Homework Links
    * Jiani & Isabelle -- [week 11 Blog](https://docs.google.com/document/d/1YBeazlSE-aDzSdHNJSLxO6dms5PBJ7t5fM4FoP2t78E/edit?usp=sharing)
    * Leyto & Kim -- [week11](https://app.notion.com/p/Week-11-41df18411fac81d1a646f6a89a6f79f8?source=copy_link)
+   * Sam & Sumru -- [Sam & Sumru](https://wp.nyu.edu/samuelgoldman/week-11-intro-to-comp-media/)
 ***
 
 ## Week 10
