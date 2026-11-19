@@ -1,3 +1,36 @@
+## Week 12
+
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regex101.com/substitution)
+   - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
+   - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
+   - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
+   - [Are pop lyrics getting more repetitive?](https://pudding.cool/2017/05/song-repetition/)
+
+* READ AND WATCH:
+   - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/1ckH7fSPyHtJ3pG1cKep06de8DDQ2FIKVvEJTqilLOWQ/edit?usp=sharing)
+      * What does it mean to understand something?
+         * Highlight 1 thing you understand.
+         * And 1 thing you don't understand. 
+         * Don't repeat what others have highlighted.
+   - Optional: [What is a transformer?](https://medium.com/@b.terryjack/deep-learning-the-transformer-9ae5e9c5a190)
+
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - Extra: [Next Gen ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
+
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1UvaozoI_eB4DhqxvYXUI5-URlZyAlq8c/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+
+***
+
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/04_sound.md)
