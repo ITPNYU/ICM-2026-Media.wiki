@@ -889,7 +889,7 @@ Thanks to [IMA Intro to ML for the Arts](https://github.com/ml5js/Intro-ML-Arts-
       it to provoke something?
     - **Questions for your classmates** • What are you unsure of, conceptually
       and technically? On what aspect(s) would you like feedback?
-  - PART 2 • Add a few slides to this
+  - PART 2 • [Add a few slides to this
     deck](https://docs.google.com/presentation/d/1x9bajgaBInKbCQ2nTtMEEkkjsAPGLq6pHKh7aeZbfEw/edit?slide=id.p#slide=id.p)
     to share your proposal. Consider using the list above as an outline to
     illustrate what’s in your head(s), e.g. include some keywords, images, or
