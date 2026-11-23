@@ -3,6 +3,23 @@
 - You can see your peers' work on [this spreadsheet](https://docs.google.com/spreadsheets/d/1um_KkSvezwi04d3NRpEXIp4NK2B9Ki5jdLMJk1xiP80/edit?resourcekey#gid=196398129) 
 - [Sign up for office hours here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ta2a4u-gElsSrutc42qq-OKV9FO41M19nl6rRjit-0b9huzFI_nlm-4mCxmeqxXQsAzpEFbOX?gv=true)
 
+## Week 12
+* READ AND WATCH:
+   - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/1WF1rGVh9t6jCggUFQTteHmirTyC9Mp_6ZT8v11VmlbI/edit?usp=sharing)
+      * What does it mean to understand something?
+         * Highlight 1 thing you understand.
+         * And 1 thing you don't understand. 
+         * Don't repeat what others have highlighted.
+   - Optional: [What is a transformer?](https://medium.com/@b.terryjack/deep-learning-the-transformer-9ae5e9c5a190)
+
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - Extra: [More ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1YbUgVBIT_CVx_N-rxitnbN0Ebgxo-7lE/edit)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+
 ## Week 11
 * DO:
    - Work in pairs. Due next week. Build a 60s algorithmic sound composition. No visuals. Just sound. 
