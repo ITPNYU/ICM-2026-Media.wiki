@@ -27,6 +27,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post)
    * Siyin-- [blog post] (https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.sslrgwq3rmgo)
+   * Yuyuan--[Week12](https://app.notion.com/p/Week12-42733caa0afd809a953ff92d07f2f47c?source=copy_link)
 ***
 
 ## Week 11
