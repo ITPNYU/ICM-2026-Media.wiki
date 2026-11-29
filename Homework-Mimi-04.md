@@ -26,7 +26,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post)
-   * Siyin-- [blog post] (https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.sslrgwq3rmgo) 
+   * Siyin-- [blog post] (https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.sslrgwq3rmgo)
 ***
 
 ## Week 11
