@@ -24,6 +24,9 @@
    - [Complete this Worksheet](https://docs.google.com/document/d/16xsTwD2CBUP5Te9x__YleCrIHl8PmCXa/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post)
+   * Siyin-- [blog post] (https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.sslrgwq3rmgo) 
 ***
 
 ## Week 11
