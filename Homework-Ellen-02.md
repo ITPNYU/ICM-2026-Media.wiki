@@ -922,12 +922,10 @@ Thanks to [IMA Intro to ML for the Arts](https://github.com/ml5js/Intro-ML-Arts-
       more useful feedback than yes/no or leading questions. Some examples:
       - What do you think the main goal or message of this project is?
       - What did you think was the first step?
-      - Did any part of the experience (visuals, sound, interaction) evoke a
-        particular reaction?
+      - How did the visuals, sound, or interaction make you feel?
       - Did anything capture your attention or make you curious? Why?
-      - Did any parts not work the way you expected?
-      - Was there a point where you wanted to stop or didn't know what to do
-        next?
+      - What, if anything, didn't work the way you expected?
+      - Where, if anywhere, did you want to stop or feel unsure what to do next?
   - PART 3 • Submit on [our homework form](https://forms.gle/4MEm1HGinnmjDx8o6)
     - Select "Week 12 • Final Project Prototype"
     - In your video walkthrough, focus on what you built for this stage: what
