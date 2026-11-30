@@ -894,3 +894,45 @@ Thanks to [IMA Intro to ML for the Arts](https://github.com/ml5js/Intro-ML-Arts-
     to share your proposal. Consider using the list above as an outline to
     illustrate what’s in your head(s), e.g. include some keywords, images, or
     embed video, etc. Everyone will share in our next class.
+
+## Week 12 • Nov 30 • Final Project Proposals
+
+### In class
+
+- Final project proposals
+- Discuss project user testing
+
+### Assignment due the night before our next class
+
+- FINAL PROJECT PROTOTYPE
+  - PART 1 • Create a working prototype of your final project to user test in
+    class next week.
+    - If your project is screen-based, be prepared to share a live sketch,
+      full-screen if possible.
+    - If your project involves some type of physical interaction, ideally bring
+      it to class or show a short video (~2 min)
+  - PART 2 • Prepare for user testing
+    - Watching how others interact with your project shows you what's working
+      (and what isn't) so you can improve the experience. Unexpected behaviors
+      can sometimes point a project in a whole new direction.
+    - User testing is not about getting everything right the first time! It's
+      about learning and iterating based on these real-world insights.
+    - Prepare at least two (2) open-ended, neutral questions for your testers
+      about the parts of your project you're unsure of. These usually lead to
+      more useful feedback than yes/no or leading questions. Some examples:
+      - What do you think the main goal or message of this project is?
+      - What did you think was the first step?
+      - Did any part of the experience (visuals, sound, interaction) evoke a
+        particular reaction?
+      - Did anything capture your attention or make you curious? Why?
+      - Did any parts not work the way you expected?
+      - Was there a point where you wanted to stop or didn't know what to do
+        next?
+  - PART 3 • Submit on [our homework form](https://forms.gle/4MEm1HGinnmjDx8o6)
+    - Select "Week 12 • Final Project Prototype"
+    - In your video walkthrough, focus on what you built for this stage: what
+      you worked on this week, what's working so far, and what you're still
+      figuring out.
+    - If your project is physical, include a short clip or demo of the
+      interaction in your video along with the code.
+    - Write your user-testing questions into the last question on the form.
