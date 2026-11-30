@@ -9,11 +9,12 @@
    - [Basho](https://docs.google.com/document/d/1H6yyVNns4GwyDUrV1EEGqx0_bIfJPkSXmOUYtxxLT1s/edit?usp=sharing)
  
 * DO: 
-   - Discover something!
-   - 
-
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   - Go deeper.
+   - Take a project (you can use an existing one) and make 5 changes in class that change the output in ways that are interesting to you. Be prepared to talk about why / how they are interesting to you.
+   - Code changes should be small enough that you can make them in class by typing them out by hand.
+   - Your changes should include both changes to data + changes to logic. 
+   - Notes should be handwritten.
+   - Post your change logs on [this spreadsheet](https://docs.google.com/spreadsheets/d/1mygLJuwa3K1Eh8S6-rSVPw8TmU2_2jlZrEhAeZwJ-ho/edit?usp=sharing).
 
 ***
 
