@@ -3,6 +3,15 @@
 - You can see your peers' work on [this spreadsheet](https://docs.google.com/spreadsheets/d/1um_KkSvezwi04d3NRpEXIp4NK2B9Ki5jdLMJk1xiP80/edit?resourcekey#gid=196398129) 
 - [Sign up for office hours here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ta2a4u-gElsSrutc42qq-OKV9FO41M19nl6rRjit-0b9huzFI_nlm-4mCxmeqxXQsAzpEFbOX?gv=true)
 
+## Week 13
+* DO: 
+   - Go deeper.
+   - Take a project (you can use an existing one) and make 5 changes in class that change the output in ways that are interesting to you. Be prepared to talk about why / how they are interesting to you.
+   - Code changes should be small enough that you can make them in class by typing them out by hand.
+   - Your changes should include both changes to data + changes to logic. 
+   - Notes should be handwritten.
+   - Post your change logs on [this spreadsheet](https://docs.google.com/spreadsheets/d/1pGEGELuszMmn2VbTBKhdaiAWNX7zW6XzLG3sCJz8exc/edit?gid=0#gid=0).
+
 ## Week 12
 * READ AND WATCH:
    - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
