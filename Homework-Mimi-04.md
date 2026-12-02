@@ -17,7 +17,6 @@
    - Post your change logs on [this spreadsheet](https://docs.google.com/spreadsheets/d/17zyEID_HBz_Sz3zbjEp3HwnBuD9hUDLSFvyT2zKKySs/edit?usp=sharing).
 
 ***
-***
 
 ## Week 12
 
