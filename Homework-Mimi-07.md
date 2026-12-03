@@ -1,3 +1,23 @@
+## Week 13: FINAL PRESENTATION!
+* RESOURCES FROM CLASS:
+   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/pi-YSlWvh) | [Commented](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
+   - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
+   - [The animal didn't cross the road...](https://drive.google.com/file/d/11myio0QJw8tApAQ-YAEuqWd5jQoUK2Ar/view?usp=sharing) which is from [this excellent but dense article about LLM](https://medium.com/@b.terryjack/deep-learning-the-transformer-9ae5e9c5a190).
+   - [Nostrils-Smile-Eyebrows](https://editor.p5js.org/icm4.0/sketches/y52yEUbMJ)
+   - [ml5](https://ml5js.org/)
+   - [Teachable Machine](https://teachablemachine.withgoogle.com/)
+   - [Basho](https://docs.google.com/document/d/1H6yyVNns4GwyDUrV1EEGqx0_bIfJPkSXmOUYtxxLT1s/edit?usp=sharing)
+   - [AI Model Collapse: What happens when an AI trains on it's own outputs.](https://www.nytimes.com/interactive/2024/08/26/upshot/ai-synthetic-data.html?unlocked_article_code=1.VFE.Cc9v.W3R3qsTPYx1k&smid=url-share)
+ 
+* DO: 
+   - Go deeper.
+   - Take a project (you can use an existing one) and make 5 changes in class that change the output in ways that are interesting to you. Be prepared to talk about why / how they are interesting to you.
+   - Code changes should be small enough that you can make them in class by typing them out by hand.
+   - Your changes should include both changes to data + changes to logic. 
+   - Notes should be handwritten.
+   - Post your change logs on [this spreadsheet](https://docs.google.com/spreadsheets/d/1N46ZeZMZt8YKcZauH_Q6qUSeUNEHIfJ3y0ZfNqNazNs/edit?usp=sharing).
+
+***
 ## Week 12
 
 * RESOURCES FROM CLASS:
