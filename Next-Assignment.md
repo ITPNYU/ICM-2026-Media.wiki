@@ -7,7 +7,7 @@
    - [ml5](https://ml5js.org/)
    - [Teachable Machine](https://teachablemachine.withgoogle.com/)
    - [Basho](https://docs.google.com/document/d/1H6yyVNns4GwyDUrV1EEGqx0_bIfJPkSXmOUYtxxLT1s/edit?usp=sharing)
-   - [AI Model Collapse: What happens when generative AI trains on it's own outputs.](https://www.nytimes.com/interactive/2024/08/26/upshot/ai-synthetic-data.html?unlocked_article_code=1.VFE.Cc9v.W3R3qsTPYx1k&smid=url-share)
+   - [AI Model Collapse: What happens when an AI trains on it's own outputs.](https://www.nytimes.com/interactive/2024/08/26/upshot/ai-synthetic-data.html?unlocked_article_code=1.VFE.Cc9v.W3R3qsTPYx1k&smid=url-share)
  
 * DO: 
    - Go deeper.
