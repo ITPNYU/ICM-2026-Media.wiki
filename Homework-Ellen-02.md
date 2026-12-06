@@ -876,7 +876,7 @@ Thanks to [IMA Intro to ML for the Arts](https://github.com/ml5js/Intro-ML-Arts-
 
 ### Assignment due at the start of our next class
 
-- FINAL PROJECT PROPOSAL
+FINAL PROJECT PROPOSAL
   - PART 1 • Research your project and collect some notes, such as:
     - **Inspirations** • How did you become interested in this idea? quotes,
       photographs, products, projects, people, music, political events, social
