@@ -904,7 +904,7 @@ Thanks to [IMA Intro to ML for the Arts](https://github.com/ml5js/Intro-ML-Arts-
 
 ### Assignment due the night before our next class
 
-- FINAL PROJECT PROTOTYPE
+FINAL PROJECT PROTOTYPE
   - PART 1 • Create a working prototype of your final project to user test in
     class next week.
     - If your project is screen-based, be prepared to share a live sketch,
