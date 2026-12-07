@@ -942,18 +942,12 @@ FINAL PROJECT PROTOTYPE
 - User testing
 - Discuss next week
 
-### Assignment due the night before our next class
+### Assignment due at the start of our next class
 
 FINAL PROJECT
-- PART 1 • Complete your final project and be ready to demo it live in class
-  next week.
-  - If it depends on hardware or a delicate setup, have a short video ready as a backup. (See these tips on [how to create a first‑person perspective demo of your final](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final) from Mimi Yin.)
-- PART 2 • [Submit on our homework form](https://forms.gle/4MEm1HGinnmjDx8o6)
-  - Select "Week 13 • Final Project."s
-  - If you are struggling with your project and can't get things to work, feel
-    free to focus your video on what didn't work and what you tried.
-  - If you're collaborating, each person needs to contribute code and submit
-    their own form and video walking through their contributions.
+- Complete your final project and be ready to demo it live in class next week.
+- If it depends on hardware or a delicate setup, have a short video ready as a backup. (See these tips on [how to create a first‑person perspective demo of your final](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final) from Mimi Yin.)
+- If you are absent for any reason, please email me a link to a video of your project in action (from beginning to end) by the end of the day on Monday, Dec 14.
 
 ## Week 14 • Dec 14 • Final Project Presentations
 
