@@ -15,7 +15,7 @@
 - [Week 10 • Nov 16 • Sound Synthesis](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-10--nov-16--sound-synthesis)
 - [Week 11 • Nov 23 • Data of Sound, Texts, APIs](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-11--nov-23--data-of-sound-text-apis)
 - [Week 12 • Nov 30 • Final Project Proposals](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-12--nov-30--final-project-proposals)
-- Week 13 • Dec 7 • Final Project User Testing
+- [Week 13 • Dec 7 • Final Project User Testing](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-13--dec-7--final-project-user-testing)
 - Week 14 • Dec 14 • Final Project Presentations
 
 ## About Our Section
